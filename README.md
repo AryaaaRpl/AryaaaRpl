@@ -1,40 +1,91 @@
-# ⚡ Hi, I'm Arya Prana Jaya
-### System Architect | Backend Lead @ ThreeDevs | LKS Champion 2026
+# Hi, I'm Arya Prana Jaya
 
-Saya adalah seorang *Software Engineer* yang berfokus pada arsitektur *backend* berkinerja tinggi, *containerization*, dan optimasi *database*. Saat ini sedang dalam misi mendigitalisasi sektor UMKM dengan solusi tingkat *Enterprise*.
+### Systems-Oriented Software Engineer \| Backend Developer \| LKS Web Technologies Champion 2026
 
----
+I build software with a focus on backend engineering, database design,
+and system architecture.
 
-### ⚙️ Technical Arsenal
+My interests go beyond writing application code. I enjoy understanding
+how systems work, designing reliable data flows, solving backend
+problems, and exploring the infrastructure behind software applications.
 
-Saya merancang dan membangun ekosistem digital dengan alat-alat berikut:
+Currently focused on building practical software solutions while
+continuously developing my engineering fundamentals.
 
-**Architecture & Ops**  
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge) ![Linux Administration](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge) ![CI/CD](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+------------------------------------------------------------------------
 
-**Backend & API**  
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Golang](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+## Technical Focus
 
-**Database & Caching**  
-![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+**Backend Engineering** - PHP & Laravel - RESTful API Development -
+Authentication & Authorization - Business Logic Implementation -
+Application Maintenance & Debugging
 
-**Frontend Environment**  
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+**Database Engineering** - MySQL - Relational Database Design - Database
+Transactions - Query & Data Consistency - Eloquent ORM
 
----
+**Systems & Infrastructure** - Linux Environment - Docker &
+Containerization - Server Fundamentals - Application Deployment - System
+Monitoring
 
-### 🚀 Current Operations
+**Frontend & Application Development** - JavaScript / TypeScript -
+React - Next.js - Tailwind CSS
 
-*   💼 **Co-Founder & Backend Lead** di **ThreeDevs Agency**, memimpin pengembangan infrastruktur server dan *API optimization* (Response time < 15ms).
-*   🏢 **Software Engineering Intern** di **PT Semesta Multitekno**, mendalami pengembangan *software* lanjutan berskala *Enterprise*.
-*   🏆 **Juara 1 Lomba Kompetensi Siswa (LKS) Kabupaten 2026** di bidang *Web Technologies*.
+**Currently Exploring** - Go - PostgreSQL - Redis - CI/CD -
+Infrastructure & Systems Engineering
 
----
+------------------------------------------------------------------------
 
-### 📊 Tactical Stats
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryaaapplg&show_icons=true&hide_border=true&title_color=00ADD8&icon_color=0db7ed&text_color=ffffff&bg_color=0d1117" alt="Arya's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryaaapplg&layout=compact&hide_border=true&title_color=00ADD8&text_color=ffffff&bg_color=0d1117" alt="Arya's Top Languages" />
-</div>
+## Current Experience
 
----
+**Co-Founder & Backend Lead --- ThreeDevs Agency** - Working on backend
+development and technical infrastructure. - Exploring API performance
+and application optimization. - Collaborating on software solutions for
+business needs.
+
+**Software Engineering Intern --- PT Semesta Multitekno** - Contributed
+to backend development for a Service Center application. - Worked with
+Laravel, database design, API development, and authentication. -
+Implemented business logic for service-ticket workflows, inventory, and
+transactions. - Worked with database transactions and locking to support
+data consistency. - Participated in testing, debugging, and application
+improvements.
+
+**LKS Web Technologies --- 1st Place, Kabupaten Level (2026)** -
+Achieved first place in the Web Technologies competition. - Earned the
+opportunity to participate in an industry internship program.
+
+------------------------------------------------------------------------
+
+## Engineering Interests
+
+I'm particularly interested in:
+
+-   Backend architecture and API design
+-   Database engineering and data consistency
+-   Linux internals and server administration
+-   Containerization and deployment workflows
+-   System reliability, monitoring, and performance
+-   Understanding software from application logic down to infrastructure
+
+I believe good software engineering is not only about making
+applications work, but also understanding why they work and how to make
+them reliable.
+
+------------------------------------------------------------------------
+
+## GitHub Statistics
+
+::: {align="center"}
+`<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryaaapplg&show_icons=true&hide_border=true&title_color=00ADD8&icon_color=0db7ed&text_color=ffffff&bg_color=0d1117" alt="Arya's GitHub Stats" />`{=html}
+`<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryaaapplg&layout=compact&hide_border=true&title_color=00ADD8&text_color=ffffff&bg_color=0d1117" alt="Arya's Top Languages" />`{=html}
+:::
+
+------------------------------------------------------------------------
+
+## Let's Connect
+
+I'm open to: - Backend development opportunities - Software engineering
+internships - Technical collaborations - Learning and building software
+with other engineers
+
+**Building software. Understanding systems. Solving problems.**
