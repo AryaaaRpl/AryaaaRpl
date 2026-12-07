@@ -1,6 +1,6 @@
 # Hi, I'm Arya Prana Jaya
 
-### Systems-Oriented Software Engineer \| Backend Developer \| LKS Web Technologies Champion 2026
+### Systems-Oriented Software Engineer | Backend Developer | LKS Web Technologies Champion 2026
 
 I build software with a focus on backend engineering, database design,
 and system architecture.
@@ -16,43 +16,61 @@ continuously developing my engineering fundamentals.
 
 ## Technical Focus
 
-**Backend Engineering** - PHP & Laravel - RESTful API Development -
-Authentication & Authorization - Business Logic Implementation -
-Application Maintenance & Debugging
+**Backend Engineering**
+- PHP & Laravel
+- RESTful API Development
+- Authentication & Authorization
+- Business Logic Implementation
+- Application Maintenance & Debugging
 
-**Database Engineering** - MySQL - Relational Database Design - Database
-Transactions - Query & Data Consistency - Eloquent ORM
+**Database Engineering**
+- MySQL
+- Relational Database Design
+- Database Transactions
+- Query & Data Consistency
+- Eloquent ORM
 
-**Systems & Infrastructure** - Linux Environment - Docker &
-Containerization - Server Fundamentals - Application Deployment - System
-Monitoring
+**Systems & Infrastructure**
+- Linux Environment
+- Docker & Containerization
+- Server Fundamentals
+- Application Deployment
+- System Monitoring
 
-**Frontend & Application Development** - JavaScript / TypeScript -
-React - Next.js - Tailwind CSS
+**Frontend & Application Development**
+- JavaScript / TypeScript
+- React
+- Next.js
+- Tailwind CSS
 
-**Currently Exploring** - Go - PostgreSQL - Redis - CI/CD -
-Infrastructure & Systems Engineering
+**Currently Exploring**
+- Go
+- PostgreSQL
+- Redis
+- CI/CD
+- Infrastructure & Systems Engineering
 
 ------------------------------------------------------------------------
 
-## Current Experience
+## Experience & Achievements
 
-**Co-Founder & Backend Lead --- ThreeDevs Agency** - Working on backend
-development and technical infrastructure. - Exploring API performance
-and application optimization. - Collaborating on software solutions for
-business needs.
+**Software Engineering Intern — PT Semesta Multitekno**
+- Contributed to backend development for a Service Center application.
+- Worked with Laravel, database design, API development, and authentication.
+- Implemented business logic for service-ticket workflows, inventory, and transactions.
+- Worked with database transactions and locking to support data consistency.
+- Participated in testing, debugging, and application improvements.
 
-**Software Engineering Intern --- PT Semesta Multitekno** - Contributed
-to backend development for a Service Center application. - Worked with
-Laravel, database design, API development, and authentication. -
-Implemented business logic for service-ticket workflows, inventory, and
-transactions. - Worked with database transactions and locking to support
-data consistency. - Participated in testing, debugging, and application
-improvements.
+**Co-Founder & Backend Lead — ThreeDevs Agency**
+- Working on backend development and technical infrastructure.
+- Exploring API performance and application optimization.
+- Collaborating on software solutions for business needs.
 
-**LKS Web Technologies --- 1st Place, Kabupaten Level (2026)** -
-Achieved first place in the Web Technologies competition. - Earned the
-opportunity to participate in an industry internship program.
+### Achievements
+
+**LKS Web Technologies — 1st Place, Kabupaten Level (2026)**
+- Achieved first place in the Web Technologies competition.
+- Earned the opportunity to participate in an industry internship program.
 
 ------------------------------------------------------------------------
 
@@ -75,17 +93,19 @@ them reliable.
 
 ## GitHub Statistics
 
-::: {align="center"}
-`<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryaaapplg&show_icons=true&hide_border=true&title_color=00ADD8&icon_color=0db7ed&text_color=ffffff&bg_color=0d1117" alt="Arya's GitHub Stats" />`{=html}
-`<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryaaapplg&layout=compact&hide_border=true&title_color=00ADD8&text_color=ffffff&bg_color=0d1117" alt="Arya's Top Languages" />`{=html}
-:::
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryaaapplg&show_icons=true&hide_border=true&title_color=00ADD8&icon_color=0db7ed&text_color=ffffff&bg_color=0d1117" alt="Arya's GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryaaapplg&layout=compact&hide_border=true&title_color=00ADD8&text_color=ffffff&bg_color=0d1117" alt="Arya's Top Languages" />
+</div>
 
 ------------------------------------------------------------------------
 
 ## Let's Connect
 
-I'm open to: - Backend development opportunities - Software engineering
-internships - Technical collaborations - Learning and building software
-with other engineers
+I'm open to:
+- Backend development opportunities
+- Software engineering internships
+- Technical collaborations
+- Learning and building software with other engineers
 
 **Building software. Understanding systems. Solving problems.**
