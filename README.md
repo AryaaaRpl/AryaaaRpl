@@ -17,36 +17,47 @@ continuously developing my engineering fundamentals.
 ## Technical Focus
 
 **Backend Engineering**
-- PHP & Laravel
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
 - RESTful API Development
 - Authentication & Authorization
 - Business Logic Implementation
 - Application Maintenance & Debugging
 
 **Database Engineering**
-- MySQL
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
 - Relational Database Design
 - Database Transactions
 - Query & Data Consistency
 - Eloquent ORM
 
 **Systems & Infrastructure**
-- Linux Environment
-- Docker & Containerization
-- Server Fundamentals
-- Application Deployment
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+- Linux Environment & Server Fundamentals
+- Containerization & Application Deployment
 - System Monitoring
 
 **Frontend & Application Development**
-- JavaScript / TypeScript
-- React
-- Next.js
-- Tailwind CSS
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Currently Exploring**
-- Go
-- PostgreSQL
-- Redis
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
 - CI/CD
 - Infrastructure & Systems Engineering
 
@@ -94,8 +105,8 @@ them reliable.
 ## GitHub Statistics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryaaapplg&show_icons=true&hide_border=true&title_color=00ADD8&icon_color=0db7ed&text_color=ffffff&bg_color=0d1117" alt="Arya's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryaaapplg&layout=compact&hide_border=true&title_color=00ADD8&text_color=ffffff&bg_color=0d1117" alt="Arya's Top Languages" />
+  <img height="180em" src="./profile-summary-card-output/dark/3-stats.svg" alt="Arya's GitHub Stats" />
+  <img height="180em" src="./profile-summary-card-output/dark/2-most-commit-language.svg" alt="Arya's Top Languages" />
 </div>
 
 ------------------------------------------------------------------------
